@@ -7,18 +7,22 @@
     <link rel="stylesheet" href="../style2.css" />
     <style>
 
-      #about, #projects, #resume, #linkedin {
-        color: #0a5c8f;
+      #about, #projects, #resume, #linkedin, #name:hover {
+        color: #0a518f;
       }
 
-      #name:hover {
-        color: #064166;
+      .header-image {
+        background-color: rgb(58, 125, 255, 1);
+      }
+
+      .project-image {
+        background-color: rgb(58, 125, 255, 0.1);
+        border-color: rgb(58, 125, 255, 0.4);
       }
 
       h3 {
         font-weight: 600;
-        color: #0a5c8f;
-        font-size: 16px;
+        color: #0a518f;
       }
 
 
@@ -64,76 +68,85 @@
       </div>
     </div>
 
+    <div class="header-image">
+      <img src="capmetro_transp.png">
+    </div>
+
     <div class="project">
 
       <div class="project-section">
-        <div class="top-section">
-          <span>
-            <h2>The Problem</h2>
-            <p>CapMetro provides essential public transportation services for Austin and its surrounding areas. The CapMetro app is the only way for riders to access real-time route updates and purchase tickets ahead of time, yet is quite difficult for a first-time user to learn.</p>
-          </span>
-
-          <span>
-            <h2>Our Solution</h2>
-          <p>My team conducted a comprehensive usability study on the CapMetro app, including a heuristic evaluation, competitive analysis, and user testing, eventually producing a detailed list of recommendations to improve the user experience of the app.</p>
-          </span>
+        <div class="main-section">
+          <h3>The Problem</h3>
+          <h2>CapMetro provides essential public transportation services for Austin and its surrounding areas. The CapMetro app is the only way for riders to access real-time route updates and purchase tickets ahead of time, yet is quite difficult for a first-time user to learn.</h2>
         </div>
       </div>
 
       <div class="project-section">
         <div class="main-section">
-          <h2>I. Heuristic Evaluation</h2>
-          <p>Our first steps were to conduct a heuristic evaluation and a competitive analysis so that we could figure out what to focus on for our user testing. One area that I focused on within the heuristic evaluation was the User Control and Freedom heuristic:</p>
+          <h3>Our Solution</h3>
+          <h2>My team conducted a comprehensive usability study on the CapMetro app, including a heuristic evaluation, competitive analysis, and user testing, eventually producing a detailed list of recommendations to improve the user experience of the app.</h2>
         </div>
       </div>
 
       <div class="project-section">
-        <h3>When searching for a route in the trip planner screen, the initial results view is cluttered with unnecessary information.</h3>
-        <div class="main-section">        
+        <div class="main-section">
+          <br>
+          <h3>Heuristic Evaluation</h3>
+        </div>
+      </div>
+
+      <div class="project-section">
+        <div class="project-image">
+
+          <p>One area that I focused on within our heuristic evaluation was the User Control and Freedom heuristic:</p>      
           <img src="capmetro/he1.png">
+          <p>When searching for a route using the Trip Planner tab, the initial results screen is cluttered with unnecessary information, while it is difficult to find something more relevant such as the trip map. My recommendation was then to collapse all the small text on the initial results screen and to display the map on the first “Trip Details” screen.</p>
         </div>
-        <h3 style="align-self: center;">However, it is difficult to find an important feature like the trip map.</h3>
+      </div>
+      
+      <div class="project-section">
+        <div class="main-section">
+          <h3>Competitive Analysis</h3>
+          <h2>We evaluated six competitors for our competitive analysis.</h2>
+          <br>
+          <p>For this, I focused on the DoorDash app, an indirect competitor to CapMetro as a food delivery app.</p>
+
+        </div>
       </div>
 
       <div class="project-section">
-        <div class="main-section">
-          <p>Here is one example of a usability problem I found in this area: when searching for a route using the Trip Planner tab, the initial results screen is cluttered with unnecessary information, while it is difficult to find something more relevant such as the trip map. My recommendation was then to collapse all the small text on the initial results screen and to display the map on the first “Trip Details” screen.</p>        
-        </div>
-      </div>
-
-      <div class="project-section">
-        <div class="main-section">
-          <h2>II. Competitive Analysis</h2>
-          <p>We evaluated six competitors for our competitive analysis. For this, I focused on the DoorDash app, an indirect competitor to CapMetro as a food delivery app. Here is one recommendation I made for CapMetro based on the DoorDash app:</p>
-          
+        <div class="project-image">          
           <div class="two-column">
             <img src="capmetro/ca2.png" style="max-height: 405px; object-fit: scale-down;">
-            <h3>The CapMetro app has a feature showing Points of Interest that the user may want to explore, but this is hidden within an obscure options menu.</h3>
+            <p>The CapMetro app has a feature showing Points of Interest that the user may want to explore, but this is hidden within an obscure options menu.</p>
           </div>
+          <br>
           
           <div class="two-column">
             <img src="capmetro/ca1.png" style="max-height: 405px; object-fit: scale-down;">
-            <h3>In contrast, the DoorDash app has large icons representing specific delivery categories for the user to browse. This menu is displayed prominently on the front page.</h3>
+            <p>In contrast, the DoorDash app has large icons representing specific delivery categories for the user to browse. This menu is displayed prominently on the front page.</p>
           </div>
+
         </div>
       </div>
 
       <div class="project-section">
         <div class="main-section">
-          <h2>III. User Testing</h2>
-          <p>We began our user testing process with a screener to find participants with a mix of experiences with both the CapMetro transit system in general and the CapMetro mobile app specifically.
-            <br><br>
-            We then conducted moderated user tests with the five participants we found. We began each session with a short interview to collect even more details about their experience with CapMetro,
-            and then we had the users complete five tasks within the app that we had outlined ahead of time, utilizing a think-aloud process.
-            <br><br>
-            Once we had completed all testing sessions, we sat down and produced summaries of our findings for each task. Here is an example that I worked on:
-          </p>
+          <h3>User Testing</h3>
+          <h2>We began our user testing process with a screener to find participants that had experience with the CapMetro app or the CapMetro transit system.</h2>
+          <br>
+
+          <p>We then conducted moderated user tests with the five participants we found. We began each session with a short interview to collect even more details about their experience with CapMetro,
+            and then we had the users complete five tasks within the app that we had outlined ahead of time, utilizing a think-aloud process.</p>
+          <br>
+
+          <p>Once we had completed all testing sessions, we sat down and produced summaries of our findings for each task.</p>
         </div>
       </div>
 
       <div class="project-section">
-        <div class="main-section" style="padding: 10px;">
-          <h3>Task 4: Finding a route to a specific location</h3>
+        <div class="project-image">
+          <h3>Task: Finding a route to a specific location</h3>
           <p>Goal: Users will locate the HEB Hancock location, and then identify a specific bus route that they can take to that location.</p>
           <h3>Results:</h3>
           <img src="capmetro/usertest.png">
@@ -153,8 +166,15 @@
 
       <div class="project-section">
         <div class="main-section">
-          <h2>IV. Final Report</h2>
-          <p>We consolidated our findings from each of the previous steps into a final report of all insights and recommendations. A summary of our findings:</p>
+          <h3>Final Report</h3>
+          <h2>We consolidated our findings from each of the previous steps into a final report of all insights and recommendations.</h2>
+          
+        </div>
+      </div>
+
+      <div class="project-section">
+        <div class="project-image">
+          <p> A summary of our findings:</p>
           <br>
           <div style="display: flex; gap: 10px;">
             <h3 style="color:#1a1b1c">Some essential functions feel “hidden” in the app, such as map view and bus stop walking directions.</h3>
@@ -179,9 +199,13 @@
             <img src="capmetro/arrow-right.svg" style="width: 45px">
             <h3 style="color:#1a1b1c">Create clear, simple pathways for each major task within the app.</h3>
           </div>
+        </div>
+      </div>
+
+      <div class="project-section">
+        <div class="main-section">
           <br>
           <h3>See the full final report <a href ="capmetro/CapMetro Final Report.pdf" target="_blank">here</a>!</h3>
-          
         </div>
       </div>
 

@@ -7,17 +7,25 @@
     <link rel="stylesheet" href="../style2.css" />
     <style>
       #name:hover {
-        color: #0f655f;
+        color: #0f6552;
       }
 
       #projects, #resume, #linkedin {
-        color: #0f655f;
+        color: #0f6552;
+      }
+
+      .header-image {
+        background-color: rgb(50,183, 141, 1);
+      }
+
+      .project-image {
+        background-color: rgb(50,183, 141, 0.1);
+        border-color: rgb(50,183, 141, 0.4);
       }
 
       h3 {
         font-weight: 600;
-        color: #0f655f;
-        font-size: 16px;
+        color: #0f6552;
       }
 
     </style>
@@ -62,59 +70,76 @@
       </div>
     </div>
 
+    <div class="header-image">
+      <img src="seats_transp.png">
+    </div>
+
+
     <div class="project">
 
       <div class="project-section">
-        <div class="top-section">
-          <span>
-            <h2>The Problem</h2>
-            <p>SEATS is a UT web app for scheduling events and monitoring attendance, used by many staff and student educators at the university including myself. As an app that has been around for a while, its usage has shifted over time so that many of its functions are now archaic or difficult to use.</p>
-          </span>
-
-          <span>
-            <h2>My Solution</h2>
-            <p>By working with SEATS users and the development team behind it, I helped produce design changes that make the app more usable for those who rely on it.</p>
-          </span>
+        <div class="main-section">
+            <h3>The Problem</h3>
+            <h2>SEATS is a UT web app for scheduling events and monitoring attendance, used by many staff and student educators at the university including myself. As an app that has been around for a while, its usage has shifted over time so that many of its functions are now archaic or difficult to use.</h2>
         </div>
       </div>
 
       <div class="project-section">
         <div class="main-section">
-          <h2>I. SEATS Introduction</h2>
-          <p>SEATS is a web app used by UT's Sanger Learning Center for supplemental education and tutoring. Its features can be broken down into three main categories:</p>
-          <h3>Creating and editing events</h3>
+            <h3>My Solution</h3>
+            <h2>Working with SEATS users and the development team behind it, I helped produce design changes that make the app more usable for those who rely on it.</h2>
+        </div>
+      </div>
+
+      <div class="project-section">
+        <div class="main-section">
+          <br>
+            <h3>SEATS Features</h3>
+          </div>
+      </div>
+
+      <div class="project-section">
+        <div class="project-image">
+          <span><h3>Creating and editing events</h3>
+          <p>Users can create events for themselves or for others and edit preexisting events.</p></span>
           <img src="seats/add event.png" style="width: 70%">
-          <p>Users can create events for themselves or for others and edit preexisting events.</p>
           <br>
 
-          <h3>Searching for events</h3>
+          <span><h3>Searching for events</h3>
+          <p>Users can search for events using specific parameters, and can download data from these searches in order to perform analytics.</p></span>
           <img src="seats/search.png" style="width: 70%">
-          <p>Users can search for events using specific parameters, and can download data from these searches in order to perform analytics.</p>
           <br>
 
-          <h3>Taking event attendance</h3>
+          <span><h3>Taking event attendance</h3>
+          <p>Users can record event attendance by checking in students with their UT EIDs.</p></span>
           <img src="seats/attendance.png" style="width: 70%">
-          <p>Users can record event attendance by checking in students with their UT EIDs.</p>
         </div>
       </div>
 
       <div class="project-section">
         <div class="main-section">
-          <h2>II. User Testing</h2>
-          <p>I outlined eight tasks spanning all three categories of features. I then conducted five moderated user tests with Sanger Learning Center staff, each with varying levels of experience with SEATS.
-            <br><br>
-            I had the users utilize a think-aloud process, and followed up with both post-task and post-test questions in order to dive deeper into their feelings about the experience. After all tests were completed, I used affinity mapping to discover insights.
-        </p>
-        <br>
-        <img src="seats/affinity mapping.png">
+          <h3>User Testing</h3>
+          <h2>I outlined eight tasks spanning all three categories of features. I then conducted five moderated user tests with Sanger Learning Center staff, each with varying levels of experience with SEATS.</h2>
         </div>
       </div>
 
       <div class="project-section">
-        <div class="main-section">
-          <h2>III. Design Changes</h2>
-          <p>After analyzing results from user testing, I presented my findings to the UT web dev team and made design recommendations based on what I discovered. The improvement process is still ongoing, but here are some changes that have been implemented so far:</p>
+        <div class="project-image">    
+          <p>I had the users utilize a think-aloud process, and followed up with both post-task and post-test questions in order to dive deeper into their feelings about the experience. After all tests were completed, I used affinity mapping to discover insights.</p>
           <br>
+          <img src="seats/affinity mapping.png">
+        </div>
+      </div>
+
+      <div class="project-section">
+        <div class="main-section">
+          <h3>Design Changes</h3>
+          <h2>After analyzing results from user testing, I presented my findings to the UT web dev team and made design recommendations based on what I discovered.</h2>
+        </div>
+      </div>
+
+      <div class="project-section">
+        <div class="project-image">
           <h3>Adding an event</h3>
           <img src="seats/test1.png">
           <p>Users thought that the search box at the top of the landing page was for creating a new event. To prevent confusion, I recommended making the "Add Event" button at the top more prominent, through both visual design and verbiage changes.</p>
@@ -131,8 +156,8 @@
 
       <div class="project-section">
         <div class="main-section">
-          <h2>IV. Next Steps</h2>
-          <p>Going forward, I will continue working with the web development team to implement rolling changes to the SEATS platform, which includes more rounds of user testing as part of an iterative design process!</p>
+          <h3>Next Steps</h3>
+          <h2>Going forward, I will continue working with the web development team to implement rolling changes to the SEATS platform, which includes more rounds of user testing as part of an iterative design process!</h2>
         </div>
       </div>
         

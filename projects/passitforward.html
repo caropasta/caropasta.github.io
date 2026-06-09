@@ -7,18 +7,22 @@
     <link rel="stylesheet" href="../style2.css" />
     <style>
 
-      #about, #projects, #resume, #linkedin {
+      #about, #projects, #resume, #linkedin, #name:hover {
         color: #EA4E51;
       }
 
-      #name:hover {
-        color: #821E1F;
+      .header-image {
+        background-color: rgb(253, 118, 100, 1);
+      }
+
+      .project-image {
+        background-color: rgb(253, 118, 100, 0.1);
+        border-color: rgb(253, 118, 100, 0.4);
       }
 
       h3 {
         font-weight: 600;
-        color: #821E1F;
-        font-size: 16px;
+        color: #EA4E51;
       }
 
     </style>
@@ -63,69 +67,88 @@
       </div>
     </div>
 
+    <div class="header-image">
+      <img src="passitforward_transp.png">
+    </div>
+
     <div class="project">
 
       <div class="project-section">
-        <div class="top-section">
-          <span>
-            <h2>The Problem</h2>
-            <p>Our team enjoys exchanging secondhand items with others within our communities. However, most online apps for giving away free items tend to be situated within larger social media experiences, and tend to be rather informal and unstructured as a result.</p>
-          </span>
-
-          <span>
-            <h2>Our Solution</h2>
-            <p>We created Pass it Forward: a structured, community based platform for users to exchange secondhand items with their real-life neighbors, fostering positive in-person interactions by promoting both fun and safety.</p>
-          </span>
+        <div class="main-section">
+            <h3>The Problem</h3>
+            <h2>Our team enjoys exchanging secondhand items with others within our communities. However, most online apps for giving away free items tend to be situated within larger social media experiences, and tend to be rather informal and unstructured as a result.</h2>
         </div>
       </div>
 
       <div class="project-section">
         <div class="main-section">
-          <h2>I. Features</h2>
-          <h3>Identity Verification</h3>
+            <h3>Our Solution</h3>
+            <h2>We created Pass it Forward: a structured, community based platform for users to exchange secondhand items with their real-life neighbors, fostering positive in-person interactions by promoting both fun and safety.</h2>
+        </div>
+      </div>
+
+      <div class="project-section">
+        <div class="project-image">
+          <span>
+            <h3>Identity Verification</h3>
+            <p>Users are prompted to verify their identity and home address upon signup, ensuring that any in-person interactions will remain safe, secure, and between neighbors.</p>
+          </span>
           <img src="pass_it_forward/signup.png">
-          <p>Users are prompted to verify their identity and home address upon signup, ensuring that any in-person interactions will remain safe, secure, and between neighbors.</p>
           <br>
 
-          <h3>Requesting Items</h3>
+          <span>
+            <h3>Requesting Items</h3>
+            <p>Users browse free item listings from their neighbors and then easily view item details and send requests for items that they are interested in.</p>
+          </span>      
           <img src="pass_it_forward/home.png">
-          <p>Users browse free item listings from your neighbors and then easily view item details and send requests for items that they are interested in.</p>
           <br>
 
-          <h3>Arranging Pickup</h3>
+          <span>
+            <h3>Arranging Pickup</h3>
+            <p>Users have the option to arrange item pickup through a step-by-step process to minimize the hassle of going back and forth.</p>
+          </span>      
           <img src="pass_it_forward/chat.png">
-          <p>Users have the option to arrange item pickup through a step-by-step process to minimize the hassle of going back and forth.</p>
           <br>
 
-          <h3>User Profiles</h3>
+          <span>
+            <h3>User Profiles</h3>
+            <p>Users can view other users' credentials and reviews so that they feel safe and comfortable completing exchanges with them.</p>
+          </span>      
           <img src="pass_it_forward/profile.png">
-          <p>Users can view other users' credentials and reviews so that they feel safe and comfortable completing exchanges with them.</p>        
         </div>
       </div>
 
       <div class="project-section">
-        <h3>We conducted preliminary user interviews and a competitive analysis to determine areas to focus on for our app.</h3>
         <div class="main-section">
-          <h2>II. Design Process</h2>
-          <p>What we discovered in our research:
+          <h3>Design Process</h3>
+          <h2>We conducted preliminary user interviews and a competitive analysis to determine areas to focus on for our app.</h2>
+
+        </div>
+      </div>
+
+      <div class="project-section">
+        <div class="main-section">         
+          <p>What we discovered in our research:<br><br>
             <ul>
               <li>There is a space in the market for a structured, community-based app for giving away free items.</li>
               <br>
               <li>The two primary concerns of our potential userbase are safety and reliability, both of which could be addressed through the creation of an app that fills the market niche that we discovered.</li>
             </ul>
           </p>
-
-          <img src="pass_it_forward/chatflow.png">
-
         </div>
+      </div>
 
-      </div>  
+      <div class="project-section">
+        <div class="project-image">
+          <img src="pass_it_forward/chatflow.png">
+          <p>Here are screens from the chat flow that I created as they progressed through the iterative design process.</p>
+        </div>
+      </div>
 
       <div class="project-section">
         <div class="main-section">         
-          <p>Our app has several measures for ensuring safety and reliability, in place throughout all steps of the verification and exchange process. I focused on designing the app's chat feature, which includes a scheduling system that makes it easy for users to meet up for item exchange.</p>
+          <h2>Our app has several measures for ensuring safety and reliability, in place throughout all steps of the verification and exchange process. I focused on designing the app's chat feature, which includes a scheduling system that makes it easy for users to meet up for item exchange.</h2>
         </div>
-        <h3>How do we ensure safety and reliability?</h3>
       </div>
 
       <div class="project-section">
@@ -145,13 +168,14 @@
 
       <div class="project-section">
         <div class="main-section">
-          <h2>III. Design System</h2>
-          <p>I worked with a partner to create the design system for our app. Through our visual design choices, we hoped to convey a sense of fun and freshness while maintaining accessibility and ease of use. The colors and font weights we selected meet WCAG AA accessibility standards.</p>
+          <h3>Design System</h3>
+          <h2>I worked with a partner to create the design system for our app.</h2>
+          <br>
+          <p>Through our visual design choices, we hoped to convey a sense of fun and freshness while maintaining accessibility and ease of use. The colors and font weights we selected meet WCAG AA accessibility standards.</p>
         </div>
       </div>
 
       <div class="project-section">
-        <h3>Our design system combines accessibility and ease of use with a touch of bold, fun flavor.</h3>
         <div class="main-section" style="background-color: #292929;">
           <img src="pass_it_forward/designsystem2.png">
         </div>
@@ -159,28 +183,40 @@
 
       <div class="project-section">
         <div class="main-section">
-          <h2>IV. User Testing</h2>
-          <p>We conducted three rounds of unmoderated user testing through UserTesting.com. After each round, we evaluated our findings and made changes, mainly in the areas of clarity and ease of use. Here are some of the changes that I ended up making to the chat flow.</p>
+          <h3>User Testing</h3>
+          <h2>We conducted three rounds of unmoderated user testing through UserTesting.com. After each round, we evaluated our findings and made changes, mainly in the areas of clarity and ease of use.</h2>
         </div>
         
-        <div class="main-section" style="width: 90%; justify-self: center;">
-          <img src="pass_it_forward/test1.png">
-          <p>Some users found it unclear whether location items were selectable, so I added outlines in order to make this more obvious.</p>
+        <div class="main-section">
+          <div class="project-image">
+            <p>Here are some of the changes that I ended up making to the chat flow.</p><br>
 
-          <br>
-          <img src="pass_it_forward/test2.png">
-          <p>Users thought that scheduled pickup times were not displayed prominently enough, so I added a clear label for this on the pickup confirmation screen.</p>
+            <div class="two-column-2">
+              <img src="pass_it_forward/test1.png">
+              <p>Some users found it unclear whether location items were selectable, so I added outlines in order to make this more obvious.</p>
+            </div>
+            <br>
 
-          <br>
-          <img src="pass_it_forward/test3.png">
-          <p>Users were confused by the fact that they were prompted to leave a review before they were sure that the exchange was completed, so I added an “Exchange complete” announcement to the review page.</p>
+            <div class="two-column-2">
+              <img src="pass_it_forward/test2.png">
+              <p>Users thought that scheduled pickup times were not displayed prominently enough, so I added a clear label for this on the pickup confirmation screen.</p>
+            </div>
+            <br>
+
+            <div class="two-column-2">
+              <img src="pass_it_forward/test3.png">
+              <p>Users were confused by the fact that they were prompted to leave a review before they were sure that the exchange was completed, so I added an “Exchange complete” announcement to the review page.</p>
+            </div>
+            <br>
+          </div>
         </div>
       </div>
 
       <div class="project-section">
         <div class="main-section">
-          <h2>V. Final Design</h2>
-          <p>Ultimately, this was an incredibly rewarding process of designing a wholly original app from start to finish! I learned a lot from my teammates, the users who tested our prototype, and the existing products that we took inspiration from.</p>
+          <h3>Final Design</h3>
+          <h2>Ultimately, this was an incredibly rewarding process of designing a wholly original app from start to finish! I learned a lot from my teammates, the users who tested our prototype, and the existing products that we took inspiration from.</h2>
+          <br>
           <p>If we were to take this project even further in the future, our hope is to expand the features that we offer, adding things like the ability to post requests for items that you are searching for.</p>
         </div>
 
