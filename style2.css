@@ -101,7 +101,8 @@ a:hover {
 }
 
 .header-image img {
-    height: 90%;
+    max-height: 90%;
+    max-width: 90%;
 }
 
 .title {
