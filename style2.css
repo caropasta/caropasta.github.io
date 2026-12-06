@@ -36,8 +36,7 @@ a:hover {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
     width: 100%;
-    padding-left: 10px;
-    padding-right: 10px;
+    padding: 10px;
     background-color: #f1efef;
     border-bottom: 1px solid #c4c4c4;
 }
@@ -51,9 +50,9 @@ a:hover {
 }
 
 #name {
-    font-size: 40px;
+    font-size: 20px;
     font-family: "Schibsted Grotesk", sans-serif;
-    font-weight: 800;
+    font-weight: 600;
     grid-column-start: 1;
     grid-column-end: 3;
 }
@@ -65,16 +64,19 @@ a:hover {
 #projects {
     color:#089568;
     text-align: center;
+    font-weight: 600;
 }
 
 #resume {
     color:#1A63EF;
     text-align: center;
+    font-weight: 600;
 }
 
 #linkedin {
     color:#EF4E4E;
     text-align: center;
+    font-weight: 600;
 }
 
 /* PROJECT */
@@ -105,7 +107,7 @@ a:hover {
 .title {
     font-size: 48px;
     font-family: "Schibsted Grotesk", sans-serif;
-    font-weight: 800;
+    font-weight: 500;
     line-height: 55px;
 }
 
@@ -180,7 +182,7 @@ h2 {
 
 h3 {
     margin: 0;
-    font-size: 18px;
+    font-size: 16px;
     /* font-family: "Red Hat Mono", monospace; */
     font-weight: 500;
     font-style: italic;
@@ -224,12 +226,12 @@ ul, ol {
 .pg-header {
     display: flex;
     flex-direction: column;
-    background-color: #f1efef;
-    text-align: center;
-    align-items: center;
-    width: 100%;
+    /* background-color: #f1efef; */
+    /* text-align: center; */
+    /* align-items: center; */
+    width: 95%;
     margin: 0;
-    padding: 60px 8%;
+    padding: 50px 0%;
     gap: 25px;
 }
 
@@ -262,12 +264,10 @@ ul, ol {
 
 .projects-box {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    width: 95%;
-    margin-top: 35px;
+    grid-template-columns: 1fr 1fr;
+    width: 90%;
     margin-bottom: 40px;
-    gap: 1%;
-    align-self: center;
+    align-self: left;
 }
 
 .container2 {
@@ -276,18 +276,20 @@ ul, ol {
     width: 95%;
     gap: 10px;
     align-self: center;
-    align-items: center;
+    align-items: left;
     padding: 10px;
     margin: 10px;
-    border-radius: 10px;
+    border-radius: 2px;
 }
 
 .container2 img {
     width: 100%;
+    border: 1px solid #f1efef;
 }
 
 .container2:hover {
-    background-color: rgb(230, 245, 170, 0.4)
+    background-color: #f1efef;
+    border: 1px solid #c4c4c4;
 }
 
 .bio {
