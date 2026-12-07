@@ -37,8 +37,8 @@ a:hover {
     grid-template-columns: 1fr 1fr 1fr 1fr;
     width: 100%;
     padding: 10px;
-    background-color: #f1efef;
-    border-bottom: 1px solid #c4c4c4;
+    /* background-color: #f1efef;
+    border-bottom: 1px solid #c4c4c4; */
 }
 
 .nav {
