@@ -265,11 +265,11 @@ ul, ol {
 
 .projects-box {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
     width: 90%;
     margin-bottom: 40px;
     align-self: left;
-    gap: 10px;
+    gap: 15px;
 }
 
 .container2 {
@@ -319,6 +319,76 @@ ul, ol {
     font-family: "Red Hat Mono";
     font-size: 14px;
     color: #babfc4;
+}
+
+/* DESIGN WORK */
+
+.design-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    width: 100%;
+}
+
+.design-text {
+    padding: 8%;
+}
+
+.design-section img {
+    width: 100%;
+    border: 1px solid #f1efef;
+}
+
+#barricade {
+    display: grid;
+    grid-column: 2 / span 3;
+    padding: 2%;
+    padding-left: 0;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 10px;
+    row-gap: 20px;
+    width: 100%;
+}
+
+#si {
+    display: flex;
+    grid-column: 2 / span 3;
+    padding: 2%;
+    padding-left: 0;
+    gap: 20px;
+    flex-direction: row;
+    width: 100%;
+}
+
+#si-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 10px;
+    width: 100%;
+}
+
+#si-2 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+}
+
+#misc {
+    display: grid;
+    padding: 2%;
+    padding-left: 0;
+    grid-column: 2 / span 3;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+#misc-2 {
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    gap: 20px;
 }
 
 @media (min-width:320px) and (max-width: 900px) {
@@ -376,6 +446,20 @@ ul, ol {
         flex-direction: column;
         padding: 60px 4%;
         align-items: center;
+    }
+    
+    .design-section {
+        display: flex;
+        flex-direction: column;
+        width: 95%;
+        margin-left: 0%;
+        gap: 10px;
+        align-self: center;
+        align-items: center;
+    }
+
+    .design-text {
+        padding: 0%;
     }
 
 }
